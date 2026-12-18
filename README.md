@@ -1,3 +1,6 @@
+<p align="center">
+<img src="https://visitor-badge.laobi.icu/badge?page_id=dearletter.dearletter&left_text=:o)&right_color=%238ADEE3" alt="Profile Views" />
+</p>
 <div align="center">
   <table>
     <tr>
@@ -17,3 +20,4 @@
     </tr>
   </table>
 </div>
+<p align="center">ㅤ<a href="https://pawsome.atabook.org/">新book</a>ㅤ<a href="https://pairing.straw.page">strwpg</a>ㅤ<a href="https://pronouns.cc/@izorlyue">pronouns.cc</a>ㅤ</p>
