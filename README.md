@@ -35,7 +35,7 @@
             <br>
             <b>ㅤㅤ( ✚ ⩊ ◝ )ㅤㅤ</b><br> <sub>friends</sub>
           </summary>
-          ecgcㅤ>ㅤ<a href="https://github.com/pawfie">@pawfie</a>ㅤ<a href="https://github.com/bibistry">@bibistry</a>ㅤ<a href="https://github.com/Iloveclairoshade">@Iloveclairoshade</a>ㅤ<a href="https://github.com/lomedys">@lomedys</a>ㅤ<a href="https://github.com/valkkiez">@valkkiez</a>ㅤ<a href="https://github.com/theothegrapelover">@theothegrapelover</a>ㅤrosette
+          ecgcㅤ>ㅤ<a href="https://github.com/pawfie">@pawfie</a>ㅤ<a href="https://github.com/nullistry">@nullistry</a>ㅤ<a href="https://github.com/Iloveclairoshade">@Iloveclairoshade</a>ㅤ<a href="https://github.com/lomedys">@lomedys</a>ㅤ<a href="https://github.com/valkkiez">@valkkiez</a>ㅤ<a href="https://github.com/theothegrapelover">@theothegrapelover</a>ㅤrosette
           <br><br>
         </details>
       </td>
