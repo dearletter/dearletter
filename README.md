@@ -25,3 +25,21 @@
 <p align="center">
   <img src=https://file.garden/akEco9X-mGilvUH6/ghmain4 width="300">
 </p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="300">
+        <details>
+          <summary>
+            <br>
+            <b>ㅤㅤ( ✚ ⩊ ◝ )ㅤㅤ</b><br> <sub>friends</sub>
+          </summary>
+          ecgcㅤ>ㅤ<a href="https://github.com/pawfie">@pawfie</a>ㅤ<a href="https://github.com/bibistry">@bibistry</a>ㅤ<a href="https://github.com/Iloveclairoshade">@Iloveclairoshade</a>ㅤ<a href="https://github.com/lomedys">@lomedys</a>ㅤ<a href="https://github.com/valkkiez">@valkkiez</a>ㅤ<a href="https://github.com/theothegrapelover">@theothegrapelover</a>ㅤrosette
+          <br><br>
+        </details>
+      </td>
+    </tr>
+  </table>
+</div>
+
