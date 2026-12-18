@@ -21,3 +21,7 @@
   </table>
 </div>
 <p align="center">ㅤ<a href="https://pawsome.atabook.org/">新book</a>ㅤ<a href="https://pairing.straw.page">strwpg</a>ㅤ<a href="https://pronouns.cc/@izorlyue">pronouns.cc</a>ㅤ</p>
+              
+<p align="center">
+  <img src=https://file.garden/akEco9X-mGilvUH6/ghmain4 width="300">
+</p>
