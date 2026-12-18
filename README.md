@@ -10,10 +10,10 @@
         <details>
           <summary>
             <br>
-            <b>ㅤㅤizo/ielㅤ(♡ > ⩊ <)ㅤheㅤminorㅤㅤ</b><br> <sub>taste of violence, trying to silence her head!</sub><br>ㅤㅤ
+            ㅤㅤ<b><ins><i>i</i>z</ins>o</b>/ielㅤ(♡ > ⩊ <)ㅤheㅤ<b><i>m</i>inor</b>ㅤㅤ<br> <sub>taste of violence, trying to silence her head!</sub><br>ㅤㅤ
           </summary>
           <br>
-          ㅤㅤ♡ㅤintpㅤsp/sx 639ㅤㅤ<b>masc non-binary</b>ㅤㅤ<br>ㅤㅤ<b>demi-aroace</b>ㅤ:ㅤi block freely
+          ㅤㅤ♡ㅤ<i>i</i>ntpㅤsp/sx 639ㅤㅤ<b>masc <i>n</i>on-binary</b>ㅤㅤ<br>ㅤㅤ<b>demi-aroace</b>ㅤ:ㅤi block <ins>freely</ins>
           <br><br>
         </details>
       </td>
