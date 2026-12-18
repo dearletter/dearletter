@@ -1,11 +1,11 @@
 <p align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=dearletter.dearletter&left_text=:o)&right_color=%238ADEE3" alt="Profile Views" />
+<img src="https://visitor-badge.laobi.icu/badge?page_id=dearletter.dearletter&left_text=:o)&right_color=%2380b3db" alt="Profile Views" />
 </p>
 <div align="center">
   <table>
     <tr>
       <td align="center">
-        <img src=https://file.garden/akEco9X-mGilvUH6/ghstan width="250" alt="cred to kira_wao on twt"
+        <img src=https://file.garden/akEco9X-mGilvUH6/ghstan1 width="250" alt="cred to kira_wao on twt"
       <td align="center">
         <details>
           <summary>
