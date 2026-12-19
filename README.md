@@ -1,6 +1,9 @@
 <p align="center">
 <img src="https://visitor-badge.laobi.icu/badge?page_id=dearletter.dearletter&left_text=:o)&right_color=%2380b3db" alt="Profile Views" />
 </p>
+<p align="center">
+  <sub> pls tell me if I'm following anyone problematic, I don't check profiles. !!</sub>
+</p>
 <div align="center">
   <table>
     <tr>
@@ -10,7 +13,7 @@
         <details>
           <summary>
             <br>
-            ㅤㅤ<b><ins><i>i</i>z</ins>o</b>/ielㅤ(♡ > ⩊ <)ㅤheㅤ<b><i>m</i>inor</b>ㅤㅤ<br> <sub>taste of violence, trying to silence her head!</sub><br>ㅤㅤ
+            ㅤㅤ<b><ins><i>i</i>z</ins>o</b>/ielㅤ(♡ > ⩊ <)ㅤheㅤ<b><i>m</i>inor</b>ㅤㅤ<br> <sub>selama denganmu kujalani penuh sumringah : ) </sub><br>ㅤㅤ
           </summary>
           <br>
           ㅤㅤ♡ㅤ<i>i</i>ntpㅤsp/sx 639ㅤㅤ<b>masc <i>n</i>on-binary</b>ㅤㅤ<br>ㅤㅤ<b>demi-aroace</b>ㅤ:ㅤi block <ins>freely</ins>
